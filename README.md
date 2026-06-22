@@ -111,5 +111,4 @@ exige cadastro nem chave de API:
 - O layout segue como referência o design fornecido em Figma (telas de
   listagem e detalhe), com adaptações de criatividade no estilo visual.
 - O projeto é componentizado, com hooks customizados isolando a lógica de
-  requisição (`usePokemonList` e `usePokemonDetail`), conforme exigido nos
-  requisitos técnicos do trabalho.
+  requisição (`usePokemonList` e `usePokemonDetail`).
