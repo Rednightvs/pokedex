@@ -40,9 +40,7 @@ function Header({ onFilter }) {
       </div>
 
       <div className="search-bar">
-        <span className="search-icon" aria-hidden="true">
-          🔍
-        </span>
+        
         <input
           type="text"
           placeholder="Digite o nome ou id do pokémon"
@@ -59,13 +57,7 @@ function Header({ onFilter }) {
           🔍
         </button>
       </div>
-
-      <div className="header-right">
-        <Link to="/" className="home-link" onClick={handleLogoClick}>
-          Home
-        </Link>
-        <div className="pokedex-device" aria-hidden="true" />
-      </div>
+      
     </header>
   );
 }
